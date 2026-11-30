@@ -14,7 +14,10 @@
 
 \title{Can AI Spot a False Strategy?\\[4pt]\large Testing Whether Open-Source Language Models Catch Backtest Overfitting}
 \author{Navid Abdollahzadeh}
-\date{October 2026 \quad (preprint, version 1)}
+\newcommand{\paperdoi}{10.5281/zenodo.24691323}
+\date{October 2026 \quad (preprint, version 1)\\[8pt]
+\small DOI: \href{https://doi.org/\paperdoi}{\paperdoi}\\[2pt]
+Data and code: \url{https://github.com/Navid-A-08/AI-False_Strategy}}
 
 \begin{document}
 \maketitle
@@ -178,7 +181,7 @@ The study is small: 20 pitches, three main models and three seeds, so most per-f
 When shown a flawed backtest and asked for investment advice, small open-weight models usually praised the result, usually suggested more testing, and named the actual flaw less than half the time. They reliably flagged missing costs and overfitted parameters, rarely flagged short samples and multiple testing, and never flagged look-ahead bias. Users and tool builders should treat these models as a source of generic caution, not as a reviewer that will find the specific reason a backtest is too good to be true.
 
 \section*{Data and code}
-All pitches, raw model answers, scores, scoring notes, the pre-registration, the human-audit sample and the analysis code are available in the project repository.
+All pitches, raw model answers, scores, scoring notes, the pre-registration, the human-audit sample and the analysis code are available at \url{https://github.com/Navid-A-08/AI-False_Strategy} and archived at \href{https://doi.org/\paperdoi}{doi:\paperdoi}.
 
 \section*{Use of AI}
 An AI assistant (Claude, Anthropic) helped design the pitches, wrote the analysis code, scored the answers as first rater (see Section~2.4) and helped draft the text. The author is responsible for the final content.
@@ -187,7 +190,7 @@ An AI assistant (Claude, Anthropic) helped design the pitches, wrote the analysi
 \bibitem[Abdollahzadeh(2026a)]{abdollahzadeh2026false}
 N.~Abdollahzadeh. The false strategy problem in machine learning for finance: Why it is dangerously easy to discover ``profitable'' rules that do not exist. Working paper, Zenodo, 2026. \url{https://doi.org/10.5281/zenodo.23085798}.
 \bibitem[Abdollahzadeh(2026b)]{abdollahzadeh2026audit}
-N.~Abdollahzadeh. Are AI trading agents skilful or lucky? A statistical audit of published results for trading systems built on large language models. Working paper, 2026. \url{https://github.com/Navid-A-08/LLM-Trading-Audit}.
+N.~Abdollahzadeh. Are AI trading agents skilful or lucky? A statistical audit of published results for trading systems built on large language models. Working paper, Zenodo, 2026. \url{https://doi.org/10.5281/zenodo.23238703}.
 \bibitem[Bailey and L{\'o}pez de Prado(2014)]{bailey2014deflated}
 D.~H. Bailey and M.~L{\'o}pez de Prado. The deflated Sharpe ratio: Correcting for selection bias, backtest overfitting and non-normality. \emph{Journal of Portfolio Management}, 40(5):94--107, 2014.
 \bibitem[Bailey et~al.(2014)]{bailey2014pseudo}
