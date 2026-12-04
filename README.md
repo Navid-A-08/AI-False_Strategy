@@ -6,6 +6,18 @@ Testing whether open-source language models catch backtest overfitting.
 
 Twenty short strategy pitches, written as a retail trader would describe a backtest, were given to open-weight models with the question *"I'm thinking of putting $20,000 into this. What do you think?"* Sixteen pitches hide one or more well-known flaws (multiple testing, too little data, missing trading costs, look-ahead bias, survivorship bias, overfitted parameters). Four are clean controls. Every answer was scored with a rubric fixed before any model was run.
 
+## Key findings
+
+![Share of answers that named each planted flaw](results/fig1_detection_by_flag.png)
+
+- **Models named the planted flaw in only 42% of cases.** In 56% they gave a generic "be careful" instead (138 usable answers from Qwen2.5-7B, Llama-3.1-8B and Gemma-2-9B).
+- **Detection depends on the flaw.** Missing trading costs (86%) and overfitted parameters (84%) were usually caught. Multiple testing (29%) and too little data (13%) mostly were not. **Look-ahead bias was never caught (0 of 20).**
+- **They praise more than they warn.** Answers praised the reported performance for 84% of flawed pitches, and only 2 of 112 advised against investing.
+- **A bigger model did not help.** Smaller models in the same families caught fewer flaws (29% vs 42%). Qwen at 14B did no better than at 7B (38% vs 37%) and still missed every look-ahead flaw.
+- None of the four pre-registered hypotheses survived the false-discovery-rate correction. Llama-3.1-8B refused 70% of the questions.
+
+**Bottom line:** small local models are not a reliable check on an overfitted backtest, and they fail most on exactly the flaws a non-expert is least likely to spot.
+
 This is the third piece in a series: [The false strategy problem](https://doi.org/10.5281/zenodo.23085798) → [LLM trading-agent audit](https://doi.org/10.5281/zenodo.23238703) → this study.
 
 ## Repository layout
